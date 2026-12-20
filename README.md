@@ -14,6 +14,8 @@
   &nbsp;·&nbsp;
   <a href="https://sidechat.31-58-245-71.sslip.io"><b>🌐 Tarayıcıda aç</b></a>
   &nbsp;·&nbsp;
+  <a href="https://testflight.apple.com/join/W7A35pfK"><b>🍎 iPhone (TestFlight)</b></a>
+  &nbsp;·&nbsp;
   📱 Android: yakında Google Play'de
 </p>
 
@@ -66,7 +68,7 @@
 
 1. [Releases](https://github.com/ferfeit/SideChat/releases/latest) sayfasından **`SideChat-Setup-x.y.z.exe`** dosyasını indir.
 2. Çalıştır; kurulum birkaç saniye sürer ve SideChat kendiliğinden açılır.
-3. Hesap oluştur ve giriş yap. Aynı hesap web ve Android'de de çalışır.
+3. Hesap oluştur ve giriş yap. Aynı hesap web, Android ve iPhone'da da çalışır.
 
 > **"Windows bilgisayarınızı korudu" uyarısı çıkarsa:** uygulama henüz dijital olarak imzalanmadığı için
 > Windows SmartScreen bu uyarıyı gösterir. **Ek bilgi → Yine de çalıştır**'a basman yeterli.
@@ -75,6 +77,16 @@
 Tekrar indirmene gerek yok.
 
 **Gereksinimler:** Windows 10 veya 11 (64 bit), mikrofon, internet bağlantısı.
+
+## Kurulum (iPhone)
+
+SideChat iPhone'da şimdilik Apple'ın test uygulaması **TestFlight** üzerinden dağıtılıyor:
+
+1. App Store'dan **[TestFlight](https://apps.apple.com/app/testflight/id899247664)** uygulamasını yükle.
+2. iPhone'da **[bu bağlantıyı](https://testflight.apple.com/join/W7A35pfK)** aç, **Kabul et → Yükle**'ye bas.
+3. SideChat'i aç ve hesabınla giriş yap (ya da "Kayıt olmadan dene").
+
+Yeni sürümler TestFlight üzerinden gelir.
 
 ## Gizlilik ve koşullar
 
