@@ -14,7 +14,7 @@
   &nbsp;·&nbsp;
   <a href="https://sidechat.31-58-245-71.sslip.io"><b>🌐 Tarayıcıda aç</b></a>
   &nbsp;·&nbsp;
-  <a href="https://testflight.apple.com/join/W7A35pfK"><b>🍎 iPhone (TestFlight)</b></a>
+  <a href="https://testflight.apple.com/join/W7A35pfK"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/apple-white.svg"><img src="icons/apple-black.svg" width="15" height="15" alt="Apple"></picture> <b>iPhone (TestFlight)</b></a>
   &nbsp;·&nbsp;
   📱 Android: yakında Google Play'de
 </p>
