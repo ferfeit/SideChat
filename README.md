@@ -16,7 +16,7 @@
   &nbsp;·&nbsp;
   <a href="https://testflight.apple.com/join/W7A35pfK"><picture><source media="(prefers-color-scheme: dark)" srcset="icons/apple-white.svg"><img src="icons/apple-black.svg" width="15" height="15" alt="Apple"></picture> <b>iPhone (TestFlight)</b></a>
   &nbsp;·&nbsp;
-  📱 Android: yakında Google Play'de
+  <picture><source media="(prefers-color-scheme: dark)" srcset="icons/googleplay-white.svg"><img src="icons/googleplay-black.svg" width="15" height="15" alt="Google Play"></picture> Android: yakında Google Play'de
 </p>
 
 <p align="center">
